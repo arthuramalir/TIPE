@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Large local datasets and archives
+public_dataset/
+TEST/
+UrbanSound8K.tar/
+
+# Generated outputs
+outputs/
+*.keras
+*.h5
+*.png
